@@ -1,8 +1,8 @@
-<p><picture><img src="./assets/banners/crab.svg" width="100%" alt="Crab Anderson — Software Engineer"></picture></p>
+<p><picture><img src="./assets/banners/crab.svg" width="100%" alt="Crab Anderson — Full-Stack Engineer"></picture></p>
 
 <h2>About me</h2>
 
-<p>I’m Crab Anderson, a software engineer based in Okinawa, Japan. My main focus is building APIs with <strong>Kotlin</strong>. I also work on web and mobile features with <strong>TypeScript</strong> and <strong>React Native</strong>.</p>
+<p>I’m Crab Anderson, a full-stack engineer based in Okinawa, Japan. I build web and mobile apps with <strong>TypeScript</strong>, <strong>React</strong>, and <strong>React Native</strong>, along with the <strong>Kotlin</strong> services that power them.</p>
 
 <p>I use <strong>Python</strong> to automate repetitive tasks, from updating spreadsheets to sending alerts when something changes.</p>
 
