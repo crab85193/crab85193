@@ -18,15 +18,15 @@
 <p>Top languages are ranked by the number of public repositories, not by time spent coding.</p>
 
 <p>
-  <a href="https://github.com/crab85193?tab=overview#js-contribution-activity"><img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/crab85193/crab85193/output/stats.svg"></a>
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/crab85193/crab85193/output/stats.svg"></a>
   <a href="https://github.com/crab85193?tab=repositories"><img width="49%" alt="Top languages by repository count" src="https://raw.githubusercontent.com/crab85193/crab85193/output/repos-per-language.svg"></a>
 </p>
 
-<p><a href="https://github.com/crab85193?tab=overview#year-list-container"><img width="100%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=crab85193&amp;hide_border=true&amp;background=101010&amp;stroke=444444&amp;ring=EEEEEE&amp;fire=EEEEEE&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=EEEEEE&amp;sideLabels=EEEEEE&amp;dates=AAAAAA"></a></p>
+<p><a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="100%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=crab85193&amp;hide_border=true&amp;background=101010&amp;stroke=444444&amp;ring=EEEEEE&amp;fire=EEEEEE&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=EEEEEE&amp;sideLabels=EEEEEE&amp;dates=AAAAAA"></a></p>
 
 <h3>Daily contributions · Last 31 days</h3>
 
-<a href="https://github.com/crab85193?tab=overview#js-contribution-activity"><img width="100%" alt="Daily GitHub contributions by date" src="https://github-readme-activity-graph.vercel.app/graph?username=crab85193&amp;bg_color=101010&amp;color=eeeeee&amp;line=aaaaaa&amp;point=ffffff&amp;hide_border=true&amp;hide_title=true"></a>
+<a href="https://github.com/Ashutosh00710/github-readme-activity-graph"><img width="100%" alt="Daily GitHub contributions by date" src="https://github-readme-activity-graph.vercel.app/graph?username=crab85193&amp;bg_color=101010&amp;color=eeeeee&amp;line=aaaaaa&amp;point=ffffff&amp;hide_border=true&amp;hide_title=true"></a>
 
 <h3>Contribution snake</h3>
 
