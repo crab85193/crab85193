@@ -1,20 +1,120 @@
-# Hello CrabAnderson!
+<p><img src="./assets/banners/crab.svg" width="100%" alt="Crab Anderson — Software Engineer"></p>
 
-## 🦀 About Me
-I work as a backend engineer for a company in Tokyo, remotely from Okinawa.
+<h2>About me</h2>
 
-🏠 [My Portfolio](https://crab-anderson.com)
+<p>I’m Crab Anderson, a software engineer based in Okinawa, Japan. My main focus is building APIs with <strong>Kotlin</strong>. I also work on web and mobile features with <strong>TypeScript</strong> and <strong>React Native</strong>.</p>
 
-## 🌱 My skills
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=8&i=py,qt,selenium,django,docker,html,css,js,bootstrap,jquery,vue,ts,react,php,postman,sentry,mysql,arduino,raspberrypi,c,cpp,java,git,github,githubactions,linux,ubuntu,nginx,vim" />
+<p>I use <strong>Python</strong> to automate repetitive tasks, from updating spreadsheets to sending alerts when something changes.</p>
 
-## 📈 Stats
+<p>Most of my development happens in <strong>Orca</strong>. I describe the behavior I want, guide <strong>Codex</strong> through implementation, and review the changes.</p>
+
 <p>
-  <img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=crab85193&count_private=true&show_icons=true&show_icons=true&theme=dark" />
-  <img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crab85193&layout=compact&count_private=true&show_icons=true&show_icons=true&theme=dark" />
+  <a href="https://crab-anderson.com"><img alt="Portfolio" src="./assets/badges/portfolio.svg"></a>
+  <a href="https://x.com/crab85193"><img alt="X @crab85193" src="https://img.shields.io/badge/@crab85193-181818?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
 </p>
 
-![a](https://github-profile-trophy.vercel.app/?username=crab85193&column=5&margin-w=5&margin-h=5&theme=darkhub)
+<h2>GitHub activity</h2>
 
-## 📨 Contact me.
-[X (Twitter) - @crab85193](https://x.com/crab85193)
+<p>Top languages are ranked by the number of public repositories, not by time spent coding.</p>
+
+<p>
+  <img width="49%" alt="GitHub stats" src="https://raw.githubusercontent.com/crab85193/crab85193/output/stats.svg">
+  <img width="49%" alt="Top languages by repository count" src="https://raw.githubusercontent.com/crab85193/crab85193/output/repos-per-language.svg">
+</p>
+
+<p><img width="100%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=crab85193&amp;hide_border=true&amp;background=101010&amp;stroke=444444&amp;ring=EEEEEE&amp;fire=EEEEEE&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=EEEEEE&amp;sideLabels=EEEEEE&amp;dates=AAAAAA"></p>
+
+<h3>Daily contributions · Last 31 days</h3>
+
+<img width="100%" alt="Daily GitHub contributions by date" src="https://github-readme-activity-graph.vercel.app/graph?username=crab85193&amp;bg_color=101010&amp;color=eeeeee&amp;line=aaaaaa&amp;point=ffffff&amp;hide_border=true&amp;hide_title=true">
+
+<h3>Contribution snake</h3>
+
+<img width="100%" alt="Animated snake tracing my contribution calendar" src="https://raw.githubusercontent.com/crab85193/crab85193/output/snake.svg">
+
+<h2>Skills</h2>
+
+<h3>Backend &amp; data</h3>
+
+<p>
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-181818?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-181818?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="Django" src="https://img.shields.io/badge/Django-181818?style=for-the-badge&amp;logo=django&amp;logoColor=white">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-181818?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-181818?style=for-the-badge&amp;logo=php&amp;logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-181818?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+</p>
+
+<h3>Web foundations</h3>
+
+<p>
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-181818?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-181818?style=for-the-badge&amp;logo=css&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&amp;logo=javascript&amp;logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
+  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-181818?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white">
+  <img alt="jQuery" src="https://img.shields.io/badge/jQuery-181818?style=for-the-badge&amp;logo=jquery&amp;logoColor=white">
+</p>
+
+<h3>Web, mobile &amp; desktop</h3>
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-181818?style=for-the-badge&amp;logo=react&amp;logoColor=white">
+  <img alt="Vue" src="https://img.shields.io/badge/Vue-181818?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white">
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-181818?style=for-the-badge&amp;logo=react&amp;logoColor=white">
+  <img alt="Expo" src="https://img.shields.io/badge/Expo-181818?style=for-the-badge&amp;logo=expo&amp;logoColor=white">
+  <img alt="Qt" src="https://img.shields.io/badge/Qt-181818?style=for-the-badge&amp;logo=qt&amp;logoColor=white">
+  <img alt="PyQt" src="https://img.shields.io/badge/PyQt-181818?style=for-the-badge&amp;logo=qt&amp;logoColor=white">
+</p>
+
+<h3>Automation &amp; integrations</h3>
+
+<p>
+  <img alt="Selenium" src="https://img.shields.io/badge/Selenium-181818?style=for-the-badge&amp;logo=selenium&amp;logoColor=white">
+  <img alt="Scrapling" src="./assets/badges/scrapling.svg">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-181818?style=for-the-badge&amp;logo=opencv&amp;logoColor=white">
+  <img alt="Twilio" src="./assets/badges/twilio.svg">
+</p>
+
+<h3>Infrastructure &amp; delivery</h3>
+
+<p>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-181818?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-181818?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-181818?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white">
+  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-181818?style=for-the-badge&amp;logo=nginx&amp;logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-181818?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white">
+</p>
+
+<h3>Developer tools</h3>
+
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-181818?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-181818?style=for-the-badge&amp;logo=postman&amp;logoColor=white">
+  <img alt="Sentry" src="https://img.shields.io/badge/Sentry-181818?style=for-the-badge&amp;logo=sentry&amp;logoColor=white">
+  <img alt="Vim" src="https://img.shields.io/badge/Vim-181818?style=for-the-badge&amp;logo=vim&amp;logoColor=white">
+</p>
+
+<h3>Systems &amp; hardware</h3>
+
+<p>
+  <img alt="C" src="https://img.shields.io/badge/C-181818?style=for-the-badge&amp;logo=c&amp;logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-181818?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+  <img alt="Arduino" src="https://img.shields.io/badge/Arduino-181818?style=for-the-badge&amp;logo=arduino&amp;logoColor=white">
+  <img alt="Raspberry Pi" src="https://img.shields.io/badge/Raspberry%20Pi-181818?style=for-the-badge&amp;logo=raspberrypi&amp;logoColor=white">
+</p>
+
+<h3>Cloud &amp; infrastructure · Used at work</h3>
+
+<p>
+  <img alt="AWS" src="./assets/badges/amazonwebservices.svg">
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-181818?style=for-the-badge&amp;logo=terraform&amp;logoColor=white">
+</p>
+
+<h3>Team collaboration</h3>
+
+<p>
+  <img alt="Linear" src="https://img.shields.io/badge/Linear-181818?style=for-the-badge&amp;logo=linear&amp;logoColor=white">
+  <img alt="Slack" src="./assets/badges/slack.svg">
+</p>
